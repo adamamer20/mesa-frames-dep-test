@@ -1,0 +1,21 @@
+# Dependabot configuration for projectmesa/mesa-frames
+# Docs: https://docs.github.com/en/code-security/dependabot
+# Place this file at .github/dependabot.yml (create the .github folder at the repo root if it doesn’t exist).
+
+version: 2
+
+updates:  # ──────────────────────────────────────────
+  # Keep Python dependencies fresh
+  # Dependabot understands pyproject.toml/uv.lock
+  # ──────────────────────────────────────────
+  - package-ecosystem: "pip"
+    directory: "/"              # pyproject.toml lives in the repo root
+    schedule:
+      interval: "weekly"
+      day: "sunday"
+      time: "04:30"
+      timezone: "Europe/Rome"
+    open-pull-requests-limit: 10
+    labels:
+      - "dependencies"
+      - "python"

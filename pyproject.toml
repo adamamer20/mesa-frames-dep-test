@@ -36,7 +36,7 @@ dependencies = [
   "typing-extensions>=4.9", #typing-extensions.Self added in 4.9
   "pyarrow",
   ## polars
-  "polars>=1.0.0", #polars._typing (see mesa_frames.types) added in 1.0.0
+  "polars>=1.36.1", #polars._typing (see mesa_frames.types) added in 1.0.0
   #"geopolars" (currently in pre-alpha)
 ]
 requires-python = ">=3.9"

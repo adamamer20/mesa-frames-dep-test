@@ -84,7 +84,7 @@ test = [
 
 dev = [
   "mesa_frames[test, docs]",
-  "mesa~=2.4.0",
+  "mesa~=3.0.3",
   "numba>=0.60",
 ]
 

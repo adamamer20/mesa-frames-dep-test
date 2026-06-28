@@ -32,7 +32,7 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Artificial Life",
 ]
 dependencies = [
-  "numpy>=2.0.2",
+  "numpy>=2.2.6",
   "typing-extensions>=4.9", #typing-extensions.Self added in 4.9
   "pyarrow",
   ## polars
